@@ -3,6 +3,9 @@
 SkillSwap is a single-page web app (SPA) built using **Flutter Web (Dart)** with **Firebase** backend services.
 
 ---
+<img width="681" height="674" alt="image" src="https://github.com/user-attachments/assets/7153ef81-b158-4cb2-ae35-21b103cbe929" />
+
+
 
 ## System Components
 
