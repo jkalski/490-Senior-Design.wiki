@@ -22,6 +22,3 @@ Welcome to the SkillSwap project wiki! This wiki contains all documentation requ
 - [Design Considerations](DesignConsiderations)  
 
 ---
-
-## Deliverables  
-- PDF/PPT deliverables are in the repo under `/docs`. Example: [Application Design PDF](../blob/main/docs/SkillSwap_Application%20Design.pdf)  
